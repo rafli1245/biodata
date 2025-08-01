@@ -1,0 +1,24 @@
+{
+    "nama" : "Rafli Nur R",
+    "tempat_lahir" : "Bandung",
+    "tanggal_lahir" : "2008-12-23",
+    "alamat" : {
+        "jalan" : "Kp. Pasung kaler RT 04 RW 08",
+        "desa" : "Katapang",
+        "kecamatan" : "Katapang"
+    },
+    "hobi" : [
+        "Badminton",
+        "Musik",
+        "Menonton Bola",
+        "baca"
+
+    ],
+    "kontak" : {
+        "email" : "raflinurrohman23@gmail.com",
+        "whatsapp" : "089524618240",
+        "github" : "rafli1245",
+        "instragram" : "@rafli.nur.r"
+        
+    }
+}
